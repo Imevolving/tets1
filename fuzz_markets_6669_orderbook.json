@@ -1,0 +1,1 @@
+{"success":true,"data":{"marketId":6669,"updateTimestampMs":1770176700446,"lastOrderSettled":{"id":"4723652","price":"0.99","kind":"LIMIT","marketId":6669,"side":"Bid","outcome":"Yes"},"asks":[],"bids":[[0.99,2032.6],[0.08,15],[0.06,20],[0.04,25],[0.02,200],[0.01,250]]}}

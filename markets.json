@@ -1,0 +1,1201 @@
+{
+  "success": true,
+  "cursor": "NTI5",
+  "data": [
+    {
+      "imageUrl": "https://static.predict.fun/automarket-btc-usd-daily",
+      "title": "BTC/USD Up or Down on Dec 05?",
+      "question": "BTC/USD Up or Down on Dec 05?",
+      "description": "This market will resolve to \"Up\" if the Pyth BTC/USD price at December 05, 2025 at 00:00:00 +00:00 is lower than at December 05, 2025 at 23:59:59 +00:00.\n\nThis market will resolve to \"Down\" if the Pyth BTC/USD price at December 05, 2025 at 00:00:00 +00:00 is higher than at December 05, 2025 at 23:59:59 +00:00.\n\nIf the two prices for these timestamps are exactly equal, this market will resolve 50-50.\n\nThe resolution source for this market is the Pyth Network BTC/USD price feed (0xe62df6c8b4a85fe1a67db44dc12de5db330f7ac66b72dc658afedf0f4a415b43). If Pyth data is unavailable, admin may use Binance, Coinbase or any other exchange as fallback.",
+      "status": "RESOLVED",
+      "isNegRisk": false,
+      "isYieldBearing": true,
+      "oracleQuestionId": "0x049434fddaa5534f38f15fb917501b073b8d38d0ebe5ad6ea42ad0b9e315cd50",
+      "conditionId": "0x4f750423586e645c5ea8b58e9509bd807ae36914ef799b78034e3d72e329fdb3",
+      "resolverAddress": "0x947cc06D38d3cB0a2BB5AdFB668b99B4FF53d7B4",
+      "questionIndex": null,
+      "spreadThreshold": 0.03,
+      "shareThreshold": 200,
+      "isBoosted": false,
+      "boostStartsAt": null,
+      "boostEndsAt": null,
+      "polymarketConditionIds": [],
+      "kalshiMarketTicker": null,
+      "categorySlug": "btc-usd-up-down-2025-12-05-00-00",
+      "createdAt": "2025-12-05T00:00:06.256Z",
+      "decimalPrecision": 2,
+      "marketVariant": "DEFAULT",
+      "variantData": null,
+      "id": 392,
+      "feeRateBps": 200,
+      "resolution": {
+        "name": "Down",
+        "indexSet": 2,
+        "status": "WON",
+        "onChainId": "13837160545691392353892385337234860023480456244656316673051367697935345378627"
+      },
+      "outcomes": [
+        {
+          "name": "Up",
+          "indexSet": 1,
+          "status": "LOST",
+          "onChainId": "56145454509410754792152959058387108047261320784273701820966331873140362226681"
+        },
+        {
+          "name": "Down",
+          "indexSet": 2,
+          "status": "WON",
+          "onChainId": "13837160545691392353892385337234860023480456244656316673051367697935345378627"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://static.predict.fun/game-awards-clair-obscur-game-of-the-year-2025-clair-obscur-expedition-33",
+      "title": "Clair Obscur: Expedition 33",
+      "question": "Will Clair Obscur: Expedition 33 win Game of the Year at the 2025 Game Awards?",
+      "description": "This market will resolve according to the Game that wins Game of the Year at the 2025 Game Awards scheduled for December 11, 2025.\n\nIf, for any reason, no winner is declared by January 31, 2026, 11:59 PM ET, this market will resolve to \"No\". \n\nThis market will resolve to \"Yes\" if Clair Obscur: Expedition 33 wins the Game of the Year award. Otherwise it will resolve to \"No\".\n\nThe primary resolution source for this market will be information from thegameawards.com; however, a consensus of credible information will also be used.",
+      "status": "RESOLVED",
+      "isNegRisk": false,
+      "isYieldBearing": false,
+      "oracleQuestionId": "0x2df020522683aac1ff85de40c83d7e67663530fc2745572e0ed623c0b701f163",
+      "conditionId": "0x22edfc16ce1267e1c6040df17a18d1599448c2ab62c136d11a665941978a6c16",
+      "resolverAddress": "0x242E1Ba24f6fC524bfb410062Ca5689A9622613d",
+      "questionIndex": null,
+      "spreadThreshold": 0.06,
+      "shareThreshold": 100,
+      "isBoosted": false,
+      "boostStartsAt": null,
+      "boostEndsAt": null,
+      "polymarketConditionIds": [
+        "0x3a99e55a822e70a74f1932fa96002de371cce1f40452e240cd51da34c3116e30"
+      ],
+      "kalshiMarketTicker": null,
+      "categorySlug": "game-awards-clair-obscur-game-of-the-year-2025",
+      "createdAt": "2025-12-05T09:33:18.853Z",
+      "decimalPrecision": 2,
+      "marketVariant": "DEFAULT",
+      "variantData": null,
+      "id": 407,
+      "feeRateBps": 200,
+      "resolution": {
+        "name": "Yes",
+        "indexSet": 1,
+        "status": "WON",
+        "onChainId": "40437221214445478921897511193122380801843041273451655499133418794197224872880"
+      },
+      "outcomes": [
+        {
+          "name": "Yes",
+          "indexSet": 1,
+          "status": "WON",
+          "onChainId": "40437221214445478921897511193122380801843041273451655499133418794197224872880"
+        },
+        {
+          "name": "No",
+          "indexSet": 2,
+          "status": "LOST",
+          "onChainId": "6565447978965720336589456290040686215779712256516973283813441189949608406067"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://static.predict.fun/match-epl-cry-mac-2025-12-14-crystal-palace-fc",
+      "title": "Crystal Palace",
+      "question": "Will Crystal Palace FC win on 2025-12-14?",
+      "description": "In the upcoming game, scheduled for December 14, 2025\nIf Crystal Palace FC wins, this market will resolve to \"Yes\".\nOtherwise, this market will resolve to \"No\".\nIf the game is postponed, this market will remain open until the game has been completed.\nIf the game is canceled entirely, with no make-up game, this market will resolve \"No\".\nThis market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.\nThe official resolution source for this market is https://www.premierleague.com/",
+      "status": "RESOLVED",
+      "isNegRisk": true,
+      "isYieldBearing": false,
+      "oracleQuestionId": "0xed368093771558124d4d6a1d8d5469faca564d14dff6efd028e3186a367adc3e",
+      "conditionId": "0xdece2df041d416d75146f22a6d9162a8e0e23a2757223e25606f3b93c2f54758",
+      "resolverAddress": "0xf61198a64C2e4CAD8CCAf218f3f2ECeFb017902F",
+      "questionIndex": 0,
+      "spreadThreshold": 0.06,
+      "shareThreshold": 100,
+      "isBoosted": false,
+      "boostStartsAt": null,
+      "boostEndsAt": null,
+      "polymarketConditionIds": [
+        "0x698a4d742ca8835f6d67a928e40502306db4a386cbe1a9980ee7d61bae4b58da"
+      ],
+      "kalshiMarketTicker": null,
+      "categorySlug": "match-epl-cry-mac-2025-12-14",
+      "createdAt": "2025-12-05T09:52:06.104Z",
+      "decimalPrecision": 2,
+      "marketVariant": "SPORTS_MATCH",
+      "variantData": null,
+      "id": 408,
+      "feeRateBps": 200,
+      "resolution": {
+        "name": "No",
+        "indexSet": 2,
+        "status": "WON",
+        "onChainId": "86773553004469519655005986702120701981722707845401650154889650209288596772987"
+      },
+      "outcomes": [
+        {
+          "name": "Yes",
+          "indexSet": 1,
+          "status": "LOST",
+          "onChainId": "12782977906576821715974146158761122508632285441213107605018465062156671770897"
+        },
+        {
+          "name": "No",
+          "indexSet": 2,
+          "status": "WON",
+          "onChainId": "86773553004469519655005986702120701981722707845401650154889650209288596772987"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://static.predict.fun/match-epl-cry-mac-2025-12-14-draw-crystal-palace-fc-vs-manchester-city-fc",
+      "title": "Draw",
+      "question": "Will Crystal Palace FC vs. Manchester City FC end in a draw?",
+      "description": "In the upcoming game, scheduled for December 14, 2025\nIf the game ends in a draw, this market will resolve to \"Yes\".\nOtherwise, this market will resolve to \"No\".\nIf the game is postponed, this market will remain open until the game has been completed.\nIf the game is canceled entirely, with no make-up game, this market will resolve to \"Yes\".\nThis market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.\nThe official resolution source for this market is https://www.premierleague.com/",
+      "status": "RESOLVED",
+      "isNegRisk": true,
+      "isYieldBearing": false,
+      "oracleQuestionId": "0xa7dd31c46532ae4fde863efb2c7b0b240596d66bdc91807143a79a4035363410",
+      "conditionId": "0x469df70bb491ca154995f8e397ba6c16db2e82b1c46a1ec8c7cc7511c0abfabe",
+      "resolverAddress": "0xf61198a64C2e4CAD8CCAf218f3f2ECeFb017902F",
+      "questionIndex": 1,
+      "spreadThreshold": 0.06,
+      "shareThreshold": 100,
+      "isBoosted": false,
+      "boostStartsAt": null,
+      "boostEndsAt": null,
+      "polymarketConditionIds": [
+        "0x4755581c190d609e29c1ff08253f9c293e3566e6d3680d83b5261458787c8889"
+      ],
+      "kalshiMarketTicker": null,
+      "categorySlug": "match-epl-cry-mac-2025-12-14",
+      "createdAt": "2025-12-05T09:52:12.878Z",
+      "decimalPrecision": 2,
+      "marketVariant": "SPORTS_MATCH",
+      "variantData": null,
+      "id": 409,
+      "feeRateBps": 200,
+      "resolution": {
+        "name": "No",
+        "indexSet": 2,
+        "status": "WON",
+        "onChainId": "6146813063732627119926090261680272455496293591761367382345171372226743501731"
+      },
+      "outcomes": [
+        {
+          "name": "Yes",
+          "indexSet": 1,
+          "status": "LOST",
+          "onChainId": "37502801784571825067220048728478782331312543810120021552854567231348901010828"
+        },
+        {
+          "name": "No",
+          "indexSet": 2,
+          "status": "WON",
+          "onChainId": "6146813063732627119926090261680272455496293591761367382345171372226743501731"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://static.predict.fun/match-epl-cry-mac-2025-12-14-manchester-city-fc",
+      "title": "Manchester City",
+      "question": "Will Manchester City FC win on 2025-12-14?",
+      "description": "In the upcoming game, scheduled for December 14, 2025\nIf Manchester City FC wins, this market will resolve to \"Yes\".\nOtherwise, this market will resolve to \"No\".\nIf the game is postponed, this market will remain open until the game has been completed.\nIf the game is canceled entirely, with no make-up game, this market will resolve \"No\".\nThis market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.\nThe official resolution source for this market is https://www.premierleague.com/",
+      "status": "RESOLVED",
+      "isNegRisk": true,
+      "isYieldBearing": false,
+      "oracleQuestionId": "0x551695883563b2fbe0c85e89be8ae7d9faa82308180872f7579a753982112358",
+      "conditionId": "0xf635525ba6e340fb1d9548104b5a83d82eec0b2c7201dcf1e1e9f6ad9bba8862",
+      "resolverAddress": "0xf61198a64C2e4CAD8CCAf218f3f2ECeFb017902F",
+      "questionIndex": 2,
+      "spreadThreshold": 0.06,
+      "shareThreshold": 100,
+      "isBoosted": false,
+      "boostStartsAt": null,
+      "boostEndsAt": null,
+      "polymarketConditionIds": [
+        "0x148dea70adf1050bf53f2ffcfe3d4d958bd2a8b653824a6e4494729fcd6f0ce7"
+      ],
+      "kalshiMarketTicker": null,
+      "categorySlug": "match-epl-cry-mac-2025-12-14",
+      "createdAt": "2025-12-05T09:52:17.481Z",
+      "decimalPrecision": 2,
+      "marketVariant": "SPORTS_MATCH",
+      "variantData": null,
+      "id": 410,
+      "feeRateBps": 200,
+      "resolution": {
+        "name": "Yes",
+        "indexSet": 1,
+        "status": "WON",
+        "onChainId": "11408908762418230867811761693216022519401312208129697837840928992053612451634"
+      },
+      "outcomes": [
+        {
+          "name": "Yes",
+          "indexSet": 1,
+          "status": "WON",
+          "onChainId": "11408908762418230867811761693216022519401312208129697837840928992053612451634"
+        },
+        {
+          "name": "No",
+          "indexSet": 2,
+          "status": "LOST",
+          "onChainId": "69441070078459311708513229757306917416234583961482018988152571646061210780934"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://static.predict.fun/automarket-btc-usd-daily",
+      "title": "BTC/USD Up or Down on Dec 06?",
+      "question": "BTC/USD Up or Down on Dec 06?",
+      "description": "This market will resolve to \"Up\" if the Pyth BTC/USD price at December 06, 2025 at 00:00:00 +00:00 is lower than at December 06, 2025 at 23:59:59 +00:00.\n\nThis market will resolve to \"Down\" if the Pyth BTC/USD price at December 06, 2025 at 00:00:00 +00:00 is higher than at December 06, 2025 at 23:59:59 +00:00.\n\nIf the two prices for these timestamps are exactly equal, this market will resolve 50-50.\n\nThe resolution source for this market is the Pyth Network BTC/USD price feed (0xe62df6c8b4a85fe1a67db44dc12de5db330f7ac66b72dc658afedf0f4a415b43). If Pyth data is unavailable, admin may use Binance, Coinbase or any other exchange as fallback.",
+      "status": "RESOLVED",
+      "isNegRisk": false,
+      "isYieldBearing": true,
+      "oracleQuestionId": "0x770658b21c0d9062ad613efa7b1aea07418c632c2d452816a571d48e7bb4b67b",
+      "conditionId": "0x0c3fd4ac712978a567cbc300a30125d24a5136ff2de4d3ff9cf8079eb8b1b4f8",
+      "resolverAddress": "0x947cc06D38d3cB0a2BB5AdFB668b99B4FF53d7B4",
+      "questionIndex": null,
+      "spreadThreshold": 0.03,
+      "shareThreshold": 200,
+      "isBoosted": false,
+      "boostStartsAt": null,
+      "boostEndsAt": null,
+      "polymarketConditionIds": [],
+      "kalshiMarketTicker": null,
+      "categorySlug": "btc-usd-up-down-2025-12-06-00-00",
+      "createdAt": "2025-12-06T00:00:24.808Z",
+      "decimalPrecision": 2,
+      "marketVariant": "DEFAULT",
+      "variantData": null,
+      "id": 422,
+      "feeRateBps": 200,
+      "resolution": {
+        "name": "Down",
+        "indexSet": 2,
+        "status": "WON",
+        "onChainId": "101472775776932247437487471369474587591535063385471282296090861441760390900175"
+      },
+      "outcomes": [
+        {
+          "name": "Up",
+          "indexSet": 1,
+          "status": "LOST",
+          "onChainId": "110627457482054510185527497475324857897292201953548961384878545357521462690196"
+        },
+        {
+          "name": "Down",
+          "indexSet": 2,
+          "status": "WON",
+          "onChainId": "101472775776932247437487471369474587591535063385471282296090861441760390900175"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://static.predict.fun/automarket-bnb-usd-daily",
+      "title": "BNB/USD Up or Down on Dec 07?",
+      "question": "BNB/USD Up or Down on Dec 07?",
+      "description": "This market will resolve to \"Up\" if the Pyth BNB/USD price at December 07, 2025 at 00:00:00 +00:00 is lower than at December 07, 2025 at 23:59:59 +00:00.\n\nThis market will resolve to \"Down\" if the Pyth BNB/USD price at December 07, 2025 at 00:00:00 +00:00 is higher than at December 07, 2025 at 23:59:59 +00:00.\n\nIf the two prices for these timestamps are exactly equal, this market will resolve 50-50.\n\nThe resolution source for this market is the Pyth Network BNB/USD price feed (0x2f95862b045670cd22bee3114c39763a4a08beeb663b145d283c31d7d1101c4f). If Pyth data is unavailable, admin may use Binance, Coinbase or any other exchange as fallback.",
+      "status": "RESOLVED",
+      "isNegRisk": false,
+      "isYieldBearing": true,
+      "oracleQuestionId": "0x84ed775ef11e042deea3c796307052a6c29e074bde12c62ab632d50a74650377",
+      "conditionId": "0x48c30955e082296fd50451da3f42792bf0415b9be5342194e7c90441d173170e",
+      "resolverAddress": "0x947cc06D38d3cB0a2BB5AdFB668b99B4FF53d7B4",
+      "questionIndex": null,
+      "spreadThreshold": 0.03,
+      "shareThreshold": 200,
+      "isBoosted": false,
+      "boostStartsAt": null,
+      "boostEndsAt": null,
+      "polymarketConditionIds": [],
+      "kalshiMarketTicker": null,
+      "categorySlug": "bnb-usd-up-down-2025-12-07-00-00",
+      "createdAt": "2025-12-07T00:00:59.310Z",
+      "decimalPrecision": 2,
+      "marketVariant": "DEFAULT",
+      "variantData": null,
+      "id": 423,
+      "feeRateBps": 200,
+      "resolution": {
+        "name": "Up",
+        "indexSet": 1,
+        "status": "WON",
+        "onChainId": "64691372205385598338135700423329590571386558075550424181234244235343423883370"
+      },
+      "outcomes": [
+        {
+          "name": "Up",
+          "indexSet": 1,
+          "status": "WON",
+          "onChainId": "64691372205385598338135700423329590571386558075550424181234244235343423883370"
+        },
+        {
+          "name": "Down",
+          "indexSet": 2,
+          "status": "LOST",
+          "onChainId": "99586684491430619095356217988339601776016502672368102412043441431968284163558"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://static.predict.fun/automarket-btc-usd-daily",
+      "title": "BTC/USD Up or Down on Dec 07?",
+      "question": "BTC/USD Up or Down on Dec 07?",
+      "description": "This market will resolve to \"Up\" if the Pyth BTC/USD price at December 07, 2025 at 00:00:00 +00:00 is lower than at December 07, 2025 at 23:59:59 +00:00.\n\nThis market will resolve to \"Down\" if the Pyth BTC/USD price at December 07, 2025 at 00:00:00 +00:00 is higher than at December 07, 2025 at 23:59:59 +00:00.\n\nIf the two prices for these timestamps are exactly equal, this market will resolve 50-50.\n\nThe resolution source for this market is the Pyth Network BTC/USD price feed (0xe62df6c8b4a85fe1a67db44dc12de5db330f7ac66b72dc658afedf0f4a415b43). If Pyth data is unavailable, admin may use Binance, Coinbase or any other exchange as fallback.",
+      "status": "RESOLVED",
+      "isNegRisk": false,
+      "isYieldBearing": true,
+      "oracleQuestionId": "0x9de5e79fb0f7c0f71de9dad309f0e3747e33b506bef554b69bd84e61c7e4f06e",
+      "conditionId": "0x28802d06e050e328852d73b5fde76a66645e82f137a2651752080b3020185632",
+      "resolverAddress": "0x947cc06D38d3cB0a2BB5AdFB668b99B4FF53d7B4",
+      "questionIndex": null,
+      "spreadThreshold": 0.03,
+      "shareThreshold": 200,
+      "isBoosted": false,
+      "boostStartsAt": null,
+      "boostEndsAt": null,
+      "polymarketConditionIds": [],
+      "kalshiMarketTicker": null,
+      "categorySlug": "btc-usd-up-down-2025-12-07-00-00",
+      "createdAt": "2025-12-07T00:00:59.351Z",
+      "decimalPrecision": 2,
+      "marketVariant": "DEFAULT",
+      "variantData": null,
+      "id": 424,
+      "feeRateBps": 200,
+      "resolution": {
+        "name": "Up",
+        "indexSet": 1,
+        "status": "WON",
+        "onChainId": "95268868713233559573178799390319777259658809698234139198941434364197753857886"
+      },
+      "outcomes": [
+        {
+          "name": "Up",
+          "indexSet": 1,
+          "status": "WON",
+          "onChainId": "95268868713233559573178799390319777259658809698234139198941434364197753857886"
+        },
+        {
+          "name": "Down",
+          "indexSet": 2,
+          "status": "LOST",
+          "onChainId": "23208570842789895813245205049947541936165358050887436794414452985534860341090"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://static.predict.fun/army-at-navy-13-12-2025-navy",
+      "title": "Navy",
+      "question": "Will Navy win?",
+      "description": "If Navy wins the Army at Navy college football game originally scheduled for Dec 13, 2025, then the market resolves to Yes.\n\nThe following market refers to the team who is the winner (or participant awarded a tie) in the Army at Navy college football game originally scheduled for Dec 13, 2025. If this game is postponed or delayed, the market will remain open and close after the rescheduled game has finished (within two weeks). If the cancelled game is not played or is rescheduled further than two weeks out, the market will resolve to a fair price for each team in accordance with the rules. If the game is declared a tie, the market will resolve to 50/50 for both teams.",
+      "status": "RESOLVED",
+      "isNegRisk": false,
+      "isYieldBearing": false,
+      "oracleQuestionId": "0x96a366f24eee35586fe3592c17651d870e0cdcb2bd52f1c393b7d0006a82b996",
+      "conditionId": "0x73e4d585ac0e1606fe15440b2cba0045c04bd69d6effb945f859137f30e12473",
+      "resolverAddress": "0x242E1Ba24f6fC524bfb410062Ca5689A9622613d",
+      "questionIndex": null,
+      "spreadThreshold": 0.06,
+      "shareThreshold": 100,
+      "isBoosted": false,
+      "boostStartsAt": null,
+      "boostEndsAt": null,
+      "polymarketConditionIds": [],
+      "kalshiMarketTicker": "KXNCAAFGAME-25DEC13ARMYNAVY-NAVY",
+      "categorySlug": "army-at-navy-13-12-2025",
+      "createdAt": "2025-12-07T15:50:29.056Z",
+      "decimalPrecision": 2,
+      "marketVariant": "SPORTS_MATCH",
+      "variantData": null,
+      "id": 426,
+      "feeRateBps": 200,
+      "resolution": {
+        "name": "Yes",
+        "indexSet": 1,
+        "status": "WON",
+        "onChainId": "76876311380054188266829214189492647115167840978940310876093686332025845764290"
+      },
+      "outcomes": [
+        {
+          "name": "Yes",
+          "indexSet": 1,
+          "status": "WON",
+          "onChainId": "76876311380054188266829214189492647115167840978940310876093686332025845764290"
+        },
+        {
+          "name": "No",
+          "indexSet": 2,
+          "status": "LOST",
+          "onChainId": "15916739578949190014463778563713387021827615990808475238718456928465883865303"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://static.predict.fun/army-at-navy-13-12-2025-army",
+      "title": "Army",
+      "question": "Will Army win?",
+      "description": "If Army wins the Army at Navy college football game originally scheduled for Dec 13, 2025, then the market resolves to Yes.\n\nThe following market refers to the team who is the winner (or participant awarded a tie) in the Army at Navy college football game originally scheduled for Dec 13, 2025. If this game is postponed or delayed, the market will remain open and close after the rescheduled game has finished (within two weeks). If the cancelled game is not played or is rescheduled further than two weeks out, the market will resolve to a fair price for each team in accordance with the rules. If the game is declared a tie, the market will resolve to 50/50 for both teams.",
+      "status": "RESOLVED",
+      "isNegRisk": false,
+      "isYieldBearing": false,
+      "oracleQuestionId": "0x54f87347e2399c16419441cd3084f74ac83c7e61e0d9dbd8e6c124b213a7a439",
+      "conditionId": "0x59dc831a9ae1da66b689299a8e29b1f1556f2274602d9cd2d3d04086c25a22c1",
+      "resolverAddress": "0x242E1Ba24f6fC524bfb410062Ca5689A9622613d",
+      "questionIndex": null,
+      "spreadThreshold": 0.06,
+      "shareThreshold": 100,
+      "isBoosted": false,
+      "boostStartsAt": null,
+      "boostEndsAt": null,
+      "polymarketConditionIds": [],
+      "kalshiMarketTicker": "KXNCAAFGAME-25DEC13ARMYNAVY-ARMY",
+      "categorySlug": "army-at-navy-13-12-2025",
+      "createdAt": "2025-12-07T15:51:18.267Z",
+      "decimalPrecision": 2,
+      "marketVariant": "SPORTS_MATCH",
+      "variantData": null,
+      "id": 427,
+      "feeRateBps": 200,
+      "resolution": {
+        "name": "No",
+        "indexSet": 2,
+        "status": "WON",
+        "onChainId": "73149571780575895690812282846863427767145697147591874157670163330976591351808"
+      },
+      "outcomes": [
+        {
+          "name": "Yes",
+          "indexSet": 1,
+          "status": "LOST",
+          "onChainId": "72250894718661502771287393323857093182893727833806369984391023845922363150362"
+        },
+        {
+          "name": "No",
+          "indexSet": 2,
+          "status": "WON",
+          "onChainId": "73149571780575895690812282846863427767145697147591874157670163330976591351808"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://static.predict.fun/automarket-bnb-usd-daily",
+      "title": "BNB/USD Up or Down on Dec 08?",
+      "question": "BNB/USD Up or Down on Dec 08?",
+      "description": "This market will resolve to \"Up\" if the Pyth BNB/USD price at December 08, 2025 at 00:00:00 +00:00 is lower than at December 08, 2025 at 23:59:59 +00:00.\n\nThis market will resolve to \"Down\" if the Pyth BNB/USD price at December 08, 2025 at 00:00:00 +00:00 is higher than at December 08, 2025 at 23:59:59 +00:00.\n\nIf the two prices for these timestamps are exactly equal, this market will resolve 50-50.\n\nThe resolution source for this market is the Pyth Network BNB/USD price feed (0x2f95862b045670cd22bee3114c39763a4a08beeb663b145d283c31d7d1101c4f). If Pyth data is unavailable, admin may use Binance, Coinbase or any other exchange as fallback.",
+      "status": "RESOLVED",
+      "isNegRisk": false,
+      "isYieldBearing": true,
+      "oracleQuestionId": "0xad18fb94b98cf7a0c19118cdd9a10bd3b6cff492469daeacf680dd89c81103d4",
+      "conditionId": "0xf665b1ff1bcdbbf42c0d21a72dcc8a134806878f2f8ae0cac577af562b8bfd20",
+      "resolverAddress": "0x947cc06D38d3cB0a2BB5AdFB668b99B4FF53d7B4",
+      "questionIndex": null,
+      "spreadThreshold": 0.03,
+      "shareThreshold": 200,
+      "isBoosted": false,
+      "boostStartsAt": null,
+      "boostEndsAt": null,
+      "polymarketConditionIds": [],
+      "kalshiMarketTicker": null,
+      "categorySlug": "bnb-usd-up-down-2025-12-08-00-00",
+      "createdAt": "2025-12-08T00:00:59.316Z",
+      "decimalPrecision": 2,
+      "marketVariant": "DEFAULT",
+      "variantData": null,
+      "id": 429,
+      "feeRateBps": 200,
+      "resolution": {
+        "name": "Up",
+        "indexSet": 1,
+        "status": "WON",
+        "onChainId": "50632347987691450880147133931678079478879893019035285555090420199044262298522"
+      },
+      "outcomes": [
+        {
+          "name": "Up",
+          "indexSet": 1,
+          "status": "WON",
+          "onChainId": "50632347987691450880147133931678079478879893019035285555090420199044262298522"
+        },
+        {
+          "name": "Down",
+          "indexSet": 2,
+          "status": "WON",
+          "onChainId": "53486992918731886096303887488244145700278335771501014957710521868663617406036"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://static.predict.fun/automarket-btc-usd-daily",
+      "title": "BTC/USD Up or Down on Dec 08?",
+      "question": "BTC/USD Up or Down on Dec 08?",
+      "description": "This market will resolve to \"Up\" if the Pyth BTC/USD price at December 08, 2025 at 00:00:00 +00:00 is lower than at December 08, 2025 at 23:59:59 +00:00.\n\nThis market will resolve to \"Down\" if the Pyth BTC/USD price at December 08, 2025 at 00:00:00 +00:00 is higher than at December 08, 2025 at 23:59:59 +00:00.\n\nIf the two prices for these timestamps are exactly equal, this market will resolve 50-50.\n\nThe resolution source for this market is the Pyth Network BTC/USD price feed (0xe62df6c8b4a85fe1a67db44dc12de5db330f7ac66b72dc658afedf0f4a415b43). If Pyth data is unavailable, admin may use Binance, Coinbase or any other exchange as fallback.",
+      "status": "RESOLVED",
+      "isNegRisk": false,
+      "isYieldBearing": true,
+      "oracleQuestionId": "0x0150a3874a3a78eb376bec2ec9ca1f08608f6e698f87be0340b36356a9a89802",
+      "conditionId": "0x2050fc6beaaa18dfd8a2b61d05584c50aeba0dc4742a6dd8e84e23c74174a761",
+      "resolverAddress": "0x947cc06D38d3cB0a2BB5AdFB668b99B4FF53d7B4",
+      "questionIndex": null,
+      "spreadThreshold": 0.03,
+      "shareThreshold": 200,
+      "isBoosted": false,
+      "boostStartsAt": null,
+      "boostEndsAt": null,
+      "polymarketConditionIds": [],
+      "kalshiMarketTicker": null,
+      "categorySlug": "btc-usd-up-down-2025-12-08-00-00",
+      "createdAt": "2025-12-08T00:00:59.356Z",
+      "decimalPrecision": 2,
+      "marketVariant": "DEFAULT",
+      "variantData": null,
+      "id": 430,
+      "feeRateBps": 200,
+      "resolution": {
+        "name": "Up",
+        "indexSet": 1,
+        "status": "WON",
+        "onChainId": "80323924443263638548684577496050495353920014099381500855177766507975689766087"
+      },
+      "outcomes": [
+        {
+          "name": "Up",
+          "indexSet": 1,
+          "status": "WON",
+          "onChainId": "80323924443263638548684577496050495353920014099381500855177766507975689766087"
+        },
+        {
+          "name": "Down",
+          "indexSet": 2,
+          "status": "WON",
+          "onChainId": "964257694227346532946970007695569159630800343587379703549299907540724758641"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://static.predict.fun/baltimore-at-cincinnati-cincinnati",
+      "title": "Cincinnati",
+      "question": "Baltimore at Cincinnati Winner?",
+      "description": "If Cincinnati wins the Baltimore at Cincinnati professional football game originally scheduled for Dec 14, 2025, then the market resolves to Yes.\n\nThe following market refers to the team who is the winner (or participant awarded a tie) in the Baltimore at Cincinnati professional football game originally scheduled for Dec 14, 2025. If this game is postponed or delayed, the market will remain open and close after the rescheduled game has finished (within two weeks). If the cancelled game is not played or is rescheduled further than two weeks out, the market will resolve to a fair price for each team in accordance with the rules. If the game is declared a tie, the market will resolve to 50/50 for both teams.",
+      "status": "RESOLVED",
+      "isNegRisk": true,
+      "isYieldBearing": false,
+      "oracleQuestionId": "0x0d32a6c6081c00e4a3c8342ead8b77d256e4afc25fa4dacbdca633d72f1c00ef",
+      "conditionId": "0x9ad751e7e54e3845bdecba95d39cabd81fbe23c6e571f95a52de1c206ad959d5",
+      "resolverAddress": "0xf61198a64C2e4CAD8CCAf218f3f2ECeFb017902F",
+      "questionIndex": 0,
+      "spreadThreshold": 0.06,
+      "shareThreshold": 100,
+      "isBoosted": false,
+      "boostStartsAt": null,
+      "boostEndsAt": null,
+      "polymarketConditionIds": [],
+      "kalshiMarketTicker": "KXNFLGAME-25DEC14BALCIN-CIN",
+      "categorySlug": "baltimore-at-cincinnati",
+      "createdAt": "2025-12-09T09:42:12.652Z",
+      "decimalPrecision": 2,
+      "marketVariant": "SPORTS_MATCH",
+      "variantData": null,
+      "id": 457,
+      "feeRateBps": 200,
+      "resolution": {
+        "name": "No",
+        "indexSet": 2,
+        "status": "WON",
+        "onChainId": "60196394392381876285080791675223709720759803514483282699151849196159549108225"
+      },
+      "outcomes": [
+        {
+          "name": "Yes",
+          "indexSet": 1,
+          "status": "LOST",
+          "onChainId": "2494831013281562267271605530464505809596836500448268408470530484631114384744"
+        },
+        {
+          "name": "No",
+          "indexSet": 2,
+          "status": "WON",
+          "onChainId": "60196394392381876285080791675223709720759803514483282699151849196159549108225"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://static.predict.fun/baltimore-at-cincinnati-baltimore",
+      "title": "Baltimore",
+      "question": "Will Baltimore be the Baltimore at Cincinnati Winner?",
+      "description": "If Baltimore wins the Baltimore at Cincinnati professional football game originally scheduled for Dec 14, 2025, then the market resolves to Yes.\n\nThe following market refers to the team who is the winner (or participant awarded a tie) in the Baltimore at Cincinnati professional football game originally scheduled for Dec 14, 2025. If this game is postponed or delayed, the market will remain open and close after the rescheduled game has finished (within two weeks). If the cancelled game is not played or is rescheduled further than two weeks out, the market will resolve to a fair price for each team in accordance with the rules. If the game is declared a tie, the market will resolve to 50/50 for both teams.",
+      "status": "RESOLVED",
+      "isNegRisk": true,
+      "isYieldBearing": false,
+      "oracleQuestionId": "0x4b04e28335278230594e100f07654d941f1902f654928f572ae77a282da750be",
+      "conditionId": "0xe3d0c8934d8b01c3e0a0b147d300e75503c0a12fc159c653a9ff063b2b32ea3e",
+      "resolverAddress": "0xf61198a64C2e4CAD8CCAf218f3f2ECeFb017902F",
+      "questionIndex": 1,
+      "spreadThreshold": 0.06,
+      "shareThreshold": 100,
+      "isBoosted": false,
+      "boostStartsAt": null,
+      "boostEndsAt": null,
+      "polymarketConditionIds": [],
+      "kalshiMarketTicker": "KXNFLGAME-25DEC14BALCIN-BAL",
+      "categorySlug": "baltimore-at-cincinnati",
+      "createdAt": "2025-12-09T09:44:53.249Z",
+      "decimalPrecision": 2,
+      "marketVariant": "SPORTS_MATCH",
+      "variantData": null,
+      "id": 458,
+      "feeRateBps": 200,
+      "resolution": {
+        "name": "Yes",
+        "indexSet": 1,
+        "status": "WON",
+        "onChainId": "21706765792480525759874100791639888600183958401692076469540667025239665810508"
+      },
+      "outcomes": [
+        {
+          "name": "Yes",
+          "indexSet": 1,
+          "status": "WON",
+          "onChainId": "21706765792480525759874100791639888600183958401692076469540667025239665810508"
+        },
+        {
+          "name": "No",
+          "indexSet": 2,
+          "status": "LOST",
+          "onChainId": "85918468698118376011399333772795127457378460151593546683988559996290677862617"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://static.predict.fun/minnesota-at-dallas-minnesota",
+      "title": "Minnesota",
+      "question": "Minnesota at Dallas Winner?",
+      "description": "If Minnesota wins the Minnesota at Dallas professional football game originally scheduled for Dec 14, 2025, then the market resolves to Yes.\n\nThe following market refers to the team who is the winner (or participant awarded a tie) in the Minnesota at Dallas professional football game originally scheduled for Dec 14, 2025. If this game is postponed or delayed, the market will remain open and close after the rescheduled game has finished (within two weeks). If the cancelled game is not played or is rescheduled further than two weeks out, the market will resolve to a fair price for each team in accordance with the rules. If the game is declared a tie, the market will resolve to 50/50 for both teams.",
+      "status": "RESOLVED",
+      "isNegRisk": true,
+      "isYieldBearing": false,
+      "oracleQuestionId": "0xa5c7043db5a7807f26508e3d64d1e34a3a04028dd05f4b71e27d4cfa7f53050d",
+      "conditionId": "0x73c8e9dd59a9205b531c8431e5112beda3081e936929b5d2576c1eede9d4403f",
+      "resolverAddress": "0xf61198a64C2e4CAD8CCAf218f3f2ECeFb017902F",
+      "questionIndex": 0,
+      "spreadThreshold": 0.06,
+      "shareThreshold": 100,
+      "isBoosted": false,
+      "boostStartsAt": null,
+      "boostEndsAt": null,
+      "polymarketConditionIds": [],
+      "kalshiMarketTicker": "KXNFLGAME-25DEC14MINDAL-MIN",
+      "categorySlug": "minnesota-at-dallas",
+      "createdAt": "2025-12-09T09:54:15.456Z",
+      "decimalPrecision": 2,
+      "marketVariant": "SPORTS_MATCH",
+      "variantData": null,
+      "id": 459,
+      "feeRateBps": 200,
+      "resolution": {
+        "name": "Yes",
+        "indexSet": 1,
+        "status": "WON",
+        "onChainId": "13037293800130753466647141467730790779311292319171704368289441177179427975573"
+      },
+      "outcomes": [
+        {
+          "name": "Yes",
+          "indexSet": 1,
+          "status": "WON",
+          "onChainId": "13037293800130753466647141467730790779311292319171704368289441177179427975573"
+        },
+        {
+          "name": "No",
+          "indexSet": 2,
+          "status": "LOST",
+          "onChainId": "34662418211158349203723808943330377923624463095868584935755573301827687416468"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://static.predict.fun/minnesota-at-dallas-dallas",
+      "title": "Dallas",
+      "question": "Will Dallas be the Minnesota at Dallas Winner?",
+      "description": "If Dallas wins the Minnesota at Dallas professional football game originally scheduled for Dec 14, 2025, then the market resolves to Yes.\n\nThe following market refers to the team who is the winner (or participant awarded a tie) in the Minnesota at Dallas professional football game originally scheduled for Dec 14, 2025. If this game is postponed or delayed, the market will remain open and close after the rescheduled game has finished (within two weeks). If the cancelled game is not played or is rescheduled further than two weeks out, the market will resolve to a fair price for each team in accordance with the rules. If the game is declared a tie, the market will resolve to 50/50 for both teams.",
+      "status": "RESOLVED",
+      "isNegRisk": true,
+      "isYieldBearing": false,
+      "oracleQuestionId": "0x35adf193c042067875c4fb0c42dbb2a7d14ab863c0307e75cf276714c08f63eb",
+      "conditionId": "0xbb8e02beeba183e1a7678af01a2a8fabe42e87f20b2f086a147d69dba59ae0bc",
+      "resolverAddress": "0xf61198a64C2e4CAD8CCAf218f3f2ECeFb017902F",
+      "questionIndex": 1,
+      "spreadThreshold": 0.06,
+      "shareThreshold": 100,
+      "isBoosted": false,
+      "boostStartsAt": null,
+      "boostEndsAt": null,
+      "polymarketConditionIds": [],
+      "kalshiMarketTicker": "KXNFLGAME-25DEC14MINDAL-DAL",
+      "categorySlug": "minnesota-at-dallas",
+      "createdAt": "2025-12-09T10:05:18.863Z",
+      "decimalPrecision": 2,
+      "marketVariant": "SPORTS_MATCH",
+      "variantData": null,
+      "id": 460,
+      "feeRateBps": 200,
+      "resolution": {
+        "name": "No",
+        "indexSet": 2,
+        "status": "WON",
+        "onChainId": "102149125387318886302800986030346487629170919174630177513800739514716407870151"
+      },
+      "outcomes": [
+        {
+          "name": "Yes",
+          "indexSet": 1,
+          "status": "LOST",
+          "onChainId": "82879309094543613056860180022652628398621367819075293099329999610330915702731"
+        },
+        {
+          "name": "No",
+          "indexSet": 2,
+          "status": "WON",
+          "onChainId": "102149125387318886302800986030346487629170919174630177513800739514716407870151"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://bnb-predict-fun.s3.us-west-2.amazonaws.com/nba-sas-nyk-2025-12-16-spurs-vs-knicks",
+      "title": "Knicks vs. Spurs",
+      "question": "Knicks vs. Spurs",
+      "description": "In the upcoming NBA game, scheduled for December 16 at 8:30PM ET:\nIf the Knicks win, the market will resolve to \"Knicks\".\nIf the Spurs win, the market will resolve to \"Spurs\".\nIf the game is postponed, this market will remain open until the game has been completed.\nIf the game is canceled entirely, with no make-up game, this market will resolve 50-50.\nThe result will be determined based on the final score including any overtime periods.",
+      "status": "RESOLVED",
+      "isNegRisk": false,
+      "isYieldBearing": false,
+      "oracleQuestionId": "0xac3b29b60b3305f4454b624344aff5bd29c755e189df0785e20e0724bca77ddc",
+      "conditionId": "0x9c21acae985f62009250853f066ea8f143a31da7c38117e8261b94e68192b7e3",
+      "resolverAddress": "0x242E1Ba24f6fC524bfb410062Ca5689A9622613d",
+      "questionIndex": null,
+      "spreadThreshold": 0.06,
+      "shareThreshold": 100,
+      "isBoosted": false,
+      "boostStartsAt": null,
+      "boostEndsAt": null,
+      "polymarketConditionIds": [
+        "0xc56c5506c20294b2d6a92a955936832b204265af93dabcdfd480d4968015662a"
+      ],
+      "kalshiMarketTicker": null,
+      "categorySlug": "nba-sas-nyk-2025-12-16",
+      "createdAt": "2025-12-15T11:29:21.182Z",
+      "decimalPrecision": 2,
+      "marketVariant": "DEFAULT",
+      "variantData": null,
+      "id": 508,
+      "feeRateBps": 200,
+      "resolution": {
+        "name": "Knicks",
+        "indexSet": 1,
+        "status": "WON",
+        "onChainId": "12358333991102823277194674266028606828970092631559242607282125011378015333269"
+      },
+      "outcomes": [
+        {
+          "name": "Knicks",
+          "indexSet": 1,
+          "status": "WON",
+          "onChainId": "12358333991102823277194674266028606828970092631559242607282125011378015333269"
+        },
+        {
+          "name": "Spurs",
+          "indexSet": 2,
+          "status": "LOST",
+          "onChainId": "114341856708422683224163652331758594999013991620317626774627272484326451421739"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://static.predict.fun/automarket-bnb-usd-daily",
+      "title": "BNB/USD Up or Down on Dec 15?",
+      "question": "BNB/USD Up or Down on Dec 15?",
+      "description": "This market will resolve to \"Up\" if the Pyth BNB/USD price at December 16th, 2025 at 12:00:00 PM ET is higher than the starting price of $852.2461207.\n\nThis market will resolve to \"Down\" if the Pyth BNB/USD price at December 16th, 2025 at 12:00:00 PM ET is lower than the starting price of $852.2461207.\n\nIf the two prices are exactly equal, this market will resolve 50-50.\n\nThe resolution source for this market is the Pyth Network BNB/USD price feed (0x2f95862b045670cd22bee3114c39763a4a08beeb663b145d283c31d7d1101c4f). If Pyth data is unavailable, admin may use Binance, Coinbase or any other exchange as fallback.\n\nCreated At: December 15th, 2025 at 12:00:00 PM ET",
+      "status": "RESOLVED",
+      "isNegRisk": false,
+      "isYieldBearing": true,
+      "oracleQuestionId": "0x9dbe8f01d278b431baf5d153ad4e6ab317a86c0bf7f669da9cd07034b293e96d",
+      "conditionId": "0x701f1414d884f28897dc959761fad2a0ef0d53cf87c20515f8b1d0f2a75abc3c",
+      "resolverAddress": "0x947cc06D38d3cB0a2BB5AdFB668b99B4FF53d7B4",
+      "questionIndex": null,
+      "spreadThreshold": 0.03,
+      "shareThreshold": 200,
+      "isBoosted": false,
+      "boostStartsAt": null,
+      "boostEndsAt": null,
+      "polymarketConditionIds": [],
+      "kalshiMarketTicker": null,
+      "categorySlug": "bnb-usd-up-down-2025-12-15-17-00",
+      "createdAt": "2025-12-15T17:00:10.428Z",
+      "decimalPrecision": 2,
+      "marketVariant": "CRYPTO_UP_DOWN",
+      "variantData": {
+        "type": "CRYPTO_UP_DOWN",
+        "startPrice": 852.2461207,
+        "endPrice": 870.77999999,
+        "priceFeedId": "0x2f95862b045670cd22bee3114c39763a4a08beeb663b145d283c31d7d1101c4f"
+      },
+      "id": 509,
+      "feeRateBps": 200,
+      "resolution": {
+        "name": "Up",
+        "indexSet": 1,
+        "status": "WON",
+        "onChainId": "95796200818586675835023600044297748190645369573870288992218190436585389620457"
+      },
+      "outcomes": [
+        {
+          "name": "Up",
+          "indexSet": 1,
+          "status": "WON",
+          "onChainId": "95796200818586675835023600044297748190645369573870288992218190436585389620457"
+        },
+        {
+          "name": "Down",
+          "indexSet": 2,
+          "status": "LOST",
+          "onChainId": "67159425751474637577566134027505190376917402860710258098138593694572443862231"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://static.predict.fun/automarket-btc-usd-daily",
+      "title": "BTC/USD Up or Down on Dec 15?",
+      "question": "BTC/USD Up or Down on Dec 15?",
+      "description": "This market will resolve to \"Up\" if the Pyth BTC/USD price at December 16th, 2025 at 12:00:00 PM ET is higher than the starting price of $86,391.37750007.\n\nThis market will resolve to \"Down\" if the Pyth BTC/USD price at December 16th, 2025 at 12:00:00 PM ET is lower than the starting price of $86,391.37750007.\n\nIf the two prices are exactly equal, this market will resolve 50-50.\n\nThe resolution source for this market is the Pyth Network BTC/USD price feed (0xe62df6c8b4a85fe1a67db44dc12de5db330f7ac66b72dc658afedf0f4a415b43). If Pyth data is unavailable, admin may use Binance, Coinbase or any other exchange as fallback.\n\nCreated At: December 15th, 2025 at 12:00:00 PM ET",
+      "status": "RESOLVED",
+      "isNegRisk": false,
+      "isYieldBearing": true,
+      "oracleQuestionId": "0x6a3df426919dab30b1441a07c188552a72623dd91c88dc219e351d3e175fc9c7",
+      "conditionId": "0xcbd0262ccd8c4002292bfcdbee85e3ba41d9b8d39dd6e50e6915136d86d828d5",
+      "resolverAddress": "0x947cc06D38d3cB0a2BB5AdFB668b99B4FF53d7B4",
+      "questionIndex": null,
+      "spreadThreshold": 0.03,
+      "shareThreshold": 200,
+      "isBoosted": false,
+      "boostStartsAt": null,
+      "boostEndsAt": null,
+      "polymarketConditionIds": [],
+      "kalshiMarketTicker": null,
+      "categorySlug": "btc-usd-up-down-2025-12-15-17-00",
+      "createdAt": "2025-12-15T17:00:10.463Z",
+      "decimalPrecision": 2,
+      "marketVariant": "CRYPTO_UP_DOWN",
+      "variantData": {
+        "type": "CRYPTO_UP_DOWN",
+        "startPrice": 86391.37750007,
+        "endPrice": 87570.88532675,
+        "priceFeedId": "0xe62df6c8b4a85fe1a67db44dc12de5db330f7ac66b72dc658afedf0f4a415b43"
+      },
+      "id": 510,
+      "feeRateBps": 200,
+      "resolution": {
+        "name": "Up",
+        "indexSet": 1,
+        "status": "WON",
+        "onChainId": "6752509501223092367802665584383221610829805401064650300271118659920589065672"
+      },
+      "outcomes": [
+        {
+          "name": "Up",
+          "indexSet": 1,
+          "status": "WON",
+          "onChainId": "6752509501223092367802665584383221610829805401064650300271118659920589065672"
+        },
+        {
+          "name": "Down",
+          "indexSet": 2,
+          "status": "LOST",
+          "onChainId": "94475211404635693522814951500737742637959194217422835634297295460742657384957"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://bnb-predict-fun.s3.us-west-2.amazonaws.com/what-will-cz-say-2025-eoy-ama-bnb-5-times",
+      "title": "BNB 5+ times",
+      "question": "Will CZ say BNB 5+ times during the 2025 EOY AMA?",
+      "description": "Changpeng Zhao (aka CZ) is set to host an AMA this Thursday, Dec 18, 4:30pm UTC+4 https://x.com/cz_binance/status/2001109316695416870\n\nThis market will resolve to \"Yes\" if CZ says the listed term during his appearance at the specified event. Otherwise, the market will resolve to \"No\".\n\nPluralization/possessive of the listed term will count toward the resolution of this market.\n\nInstances where the term is used in a compound word will count regardless of context (e.g. joyful is not a compound word for \"joy,\" however \"killjoy\" is a compounding of the words \"kill\" and \"joy\").\n\nIf this market requires a specified number of mentions of a person’s first or last name, a full-name mention will count as one mention (e.g., if a market is about “Prediction / Market 5+ times,” a mention of “Prediction market” will count once).\n\nAI-generated audio or video will not count toward this market's resolution.\n\nThis market is explicitly about CZ's scheduled address on December 18, 2025. Speeches, events, or comments that occur outside of the named, scheduled event will not qualify toward this market's resolution.\n\nIf this event is definitively cancelled, or otherwise is not aired by December 23, 2025, 11:59 PM UTC+4, this market will resolve to \"No\".\n\nThe resolution source will be the X spaces hosted by BNBCHAIN. Only remarks which are broadcast or streamed live will count toward this market's resolution.",
+      "status": "RESOLVED",
+      "isNegRisk": false,
+      "isYieldBearing": false,
+      "oracleQuestionId": "0x5098d41eb2affe471774ccbc867a21a86cf0ad9ac1ec4b08970408f808fc3dfe",
+      "conditionId": "0x00d50ec623b165bef3d9efcfd5f383cad88204fffbc334e2091c398b12c0c430",
+      "resolverAddress": "0x242E1Ba24f6fC524bfb410062Ca5689A9622613d",
+      "questionIndex": null,
+      "spreadThreshold": 0.06,
+      "shareThreshold": 50,
+      "isBoosted": false,
+      "boostStartsAt": null,
+      "boostEndsAt": null,
+      "polymarketConditionIds": [],
+      "kalshiMarketTicker": null,
+      "categorySlug": "what-will-cz-say-2025-eoy-ama",
+      "createdAt": "2025-12-17T15:37:15.627Z",
+      "decimalPrecision": 2,
+      "marketVariant": "DEFAULT",
+      "variantData": null,
+      "id": 524,
+      "feeRateBps": 200,
+      "resolution": {
+        "name": "Yes",
+        "indexSet": 1,
+        "status": "WON",
+        "onChainId": "57139704388501903776712071653110306322327098680051917576575149795235543039297"
+      },
+      "outcomes": [
+        {
+          "name": "Yes",
+          "indexSet": 1,
+          "status": "WON",
+          "onChainId": "57139704388501903776712071653110306322327098680051917576575149795235543039297"
+        },
+        {
+          "name": "No",
+          "indexSet": 2,
+          "status": "LOST",
+          "onChainId": "105150125919702946142608649549184451901067523056918020218552214255760162321112"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://bnb-predict-fun.s3.us-west-2.amazonaws.com/what-will-cz-say-2025-eoy-ama-builder-3-times",
+      "title": "Builder 3+ times",
+      "question": "Will CZ say Builder 3+ times during the 2025 EOY AMA?",
+      "description": "Changpeng Zhao (aka CZ) is set to host an AMA this hursday, Dec 18, 4:30pm UTC+4 https://x.com/cz_binance/status/2001109316695416870\n\nThis market will resolve to \"Yes\" if CZ says the listed term during his appearance at the specified event. Otherwise, the market will resolve to \"No\".\n\nPluralization/possessive of the listed term will count toward the resolution of this market.\n\nMentions of \"build\" and its inflections or plurals (builds, built, building) will not count toward the resolution of this market.\n\nInstances where the term is used in a compound word will count regardless of context (e.g. joyful is not a compound word for \"joy,\" however \"killjoy\" is a compounding of the words \"kill\" and \"joy\").\n\nIf this market requires a specified number of mentions of a person’s first or last name, a full-name mention will count as one mention (e.g., if a market is about “Prediction / Market 5+ times,” a mention of “Prediction market” will count once).\n\nAI-generated audio or video will not count toward this market's resolution.\n\nThis market is explicitly about CZ's scheduled address on December 18, 2025. Speeches, events, or comments that occur outside of the named, scheduled event will not qualify toward this market's resolution.\n\nIf this event is definitively cancelled, or otherwise is not aired by December 23, 2025, 11:59 PM UTC+4, this market will resolve to \"No\".\n\nThe resolution source will be the X spaces hosted by BNBCHAIN. Only remarks which are broadcast or streamed live will count toward this market's resolution.",
+      "status": "RESOLVED",
+      "isNegRisk": false,
+      "isYieldBearing": false,
+      "oracleQuestionId": "0xaedbeb74008a1685b27cf1e56a736ee6bab2b0a11688a214f6b94f94fdd78a2e",
+      "conditionId": "0x432a5ae993496939d7d7508c2295123fc77c6f071030672cd8d94f5670416f4c",
+      "resolverAddress": "0x242E1Ba24f6fC524bfb410062Ca5689A9622613d",
+      "questionIndex": null,
+      "spreadThreshold": 0.06,
+      "shareThreshold": 50,
+      "isBoosted": false,
+      "boostStartsAt": null,
+      "boostEndsAt": null,
+      "polymarketConditionIds": [],
+      "kalshiMarketTicker": null,
+      "categorySlug": "what-will-cz-say-2025-eoy-ama",
+      "createdAt": "2025-12-17T15:38:01.685Z",
+      "decimalPrecision": 2,
+      "marketVariant": "DEFAULT",
+      "variantData": null,
+      "id": 525,
+      "feeRateBps": 200,
+      "resolution": {
+        "name": "Yes",
+        "indexSet": 1,
+        "status": "WON",
+        "onChainId": "19150561527297156166405967965995584241552404439467330036698791215797328273176"
+      },
+      "outcomes": [
+        {
+          "name": "Yes",
+          "indexSet": 1,
+          "status": "WON",
+          "onChainId": "19150561527297156166405967965995584241552404439467330036698791215797328273176"
+        },
+        {
+          "name": "No",
+          "indexSet": 2,
+          "status": "LOST",
+          "onChainId": "56453012920406258775699442968138885426569458169369113700957573468046105334149"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://bnb-predict-fun.s3.us-west-2.amazonaws.com/what-will-cz-say-2025-eoy-ama-million",
+      "title": "Million",
+      "question": "Will CZ say Million during the 2025 EOY AMA?",
+      "description": "Changpeng Zhao (aka CZ) is set to host an AMA this Thursday, Dec 18, 4:30pm UTC+4 https://x.com/cz_binance/status/2001109316695416870\n\nThis market will resolve to \"Yes\" if CZ says the listed term during his appearance at the specified event. Otherwise, the market will resolve to \"No\".\n\nPluralization/possessive of the listed term will count toward the resolution of this market.\n\nInstances where the term is used in a compound word will count regardless of context (e.g. joyful is not a compound word for \"joy,\" however \"killjoy\" is a compounding of the words \"kill\" and \"joy\").\n\nIf this market requires a specified number of mentions of a person’s first or last name, a full-name mention will count as one mention (e.g., if a market is about “Prediction / Market 5+ times,” a mention of “Prediction market” will count once).\n\nAI-generated audio or video will not count toward this market's resolution.\n\nThis market is explicitly about CZ's scheduled address on December 18, 2025. Speeches, events, or comments that occur outside of the named, scheduled event will not qualify toward this market's resolution.\n\nIf this event is definitively cancelled, or otherwise is not aired by December 23, 2025, 11:59 PM UTC+4, this market will resolve to \"No\".\n\nThe resolution source will be the X spaces hosted by BNBCHAIN. Only remarks which are broadcast or streamed live will count toward this market's resolution.",
+      "status": "RESOLVED",
+      "isNegRisk": false,
+      "isYieldBearing": false,
+      "oracleQuestionId": "0x91aac14d14fe010f2e175f40b21a5751fb3c330df15018a457ddbff5886612b1",
+      "conditionId": "0xff4a1cfbcee1cf27241e475eb0ad4ea5228100777495c38e01395898bd3b8deb",
+      "resolverAddress": "0x242E1Ba24f6fC524bfb410062Ca5689A9622613d",
+      "questionIndex": null,
+      "spreadThreshold": 0.06,
+      "shareThreshold": 50,
+      "isBoosted": false,
+      "boostStartsAt": null,
+      "boostEndsAt": null,
+      "polymarketConditionIds": [],
+      "kalshiMarketTicker": null,
+      "categorySlug": "what-will-cz-say-2025-eoy-ama",
+      "createdAt": "2025-12-17T15:39:22.263Z",
+      "decimalPrecision": 2,
+      "marketVariant": "DEFAULT",
+      "variantData": null,
+      "id": 526,
+      "feeRateBps": 200,
+      "resolution": {
+        "name": "Yes",
+        "indexSet": 1,
+        "status": "WON",
+        "onChainId": "66284370802810102334868428593033378126862657442723115861185795174040194737743"
+      },
+      "outcomes": [
+        {
+          "name": "Yes",
+          "indexSet": 1,
+          "status": "WON",
+          "onChainId": "66284370802810102334868428593033378126862657442723115861185795174040194737743"
+        },
+        {
+          "name": "No",
+          "indexSet": 2,
+          "status": "LOST",
+          "onChainId": "21849743960235522210425225270598374727379167314472160366076600772336955210240"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://bnb-predict-fun.s3.us-west-2.amazonaws.com/what-will-cz-say-2025-eoy-ama-billion",
+      "title": "Billion",
+      "question": "Will CZ say Billion during the 2025 EOY AMA?",
+      "description": "Changpeng Zhao (aka CZ) is set to host an AMA this Thursday, Dec 18, 4:30pm UTC+4 https://x.com/cz_binance/status/2001109316695416870\n\nThis market will resolve to \"Yes\" if CZ says the listed term during his appearance at the specified event. Otherwise, the market will resolve to \"No\".\n\nPluralization/possessive of the listed term will count toward the resolution of this market.\n\nInstances where the term is used in a compound word will count regardless of context (e.g. joyful is not a compound word for \"joy,\" however \"killjoy\" is a compounding of the words \"kill\" and \"joy\").\n\nIf this market requires a specified number of mentions of a person’s first or last name, a full-name mention will count as one mention (e.g., if a market is about “Prediction / Market 5+ times,” a mention of “Prediction market” will count once).\n\nAI-generated audio or video will not count toward this market's resolution.\n\nThis market is explicitly about CZ's scheduled address on December 18, 2025. Speeches, events, or comments that occur outside of the named, scheduled event will not qualify toward this market's resolution.\n\nIf this event is definitively cancelled, or otherwise is not aired by December 23, 2025, 11:59 PM UTC+4, this market will resolve to \"No\".\n\nThe resolution source will be the X spaces hosted by BNBCHAIN. Only remarks which are broadcast or streamed live will count toward this market's resolution.",
+      "status": "RESOLVED",
+      "isNegRisk": false,
+      "isYieldBearing": false,
+      "oracleQuestionId": "0x8ff43ba17a9c95c69a58ab798bc5223e48e20f530c1d48d185b26470bb63f4ec",
+      "conditionId": "0xecdb076af9815a4d7971c629586bda76e9190585d05639cd85b84d2d15d556c2",
+      "resolverAddress": "0x242E1Ba24f6fC524bfb410062Ca5689A9622613d",
+      "questionIndex": null,
+      "spreadThreshold": 0.06,
+      "shareThreshold": 50,
+      "isBoosted": false,
+      "boostStartsAt": null,
+      "boostEndsAt": null,
+      "polymarketConditionIds": [],
+      "kalshiMarketTicker": null,
+      "categorySlug": "what-will-cz-say-2025-eoy-ama",
+      "createdAt": "2025-12-17T15:40:04.756Z",
+      "decimalPrecision": 2,
+      "marketVariant": "DEFAULT",
+      "variantData": null,
+      "id": 527,
+      "feeRateBps": 200,
+      "resolution": {
+        "name": "Yes",
+        "indexSet": 1,
+        "status": "WON",
+        "onChainId": "105401999338320699299139814306015367911534689612229640894628103579857219871368"
+      },
+      "outcomes": [
+        {
+          "name": "Yes",
+          "indexSet": 1,
+          "status": "WON",
+          "onChainId": "105401999338320699299139814306015367911534689612229640894628103579857219871368"
+        },
+        {
+          "name": "No",
+          "indexSet": 2,
+          "status": "LOST",
+          "onChainId": "100066859240017368938741187569838777031869576690894277801772453907457337431903"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://bnb-predict-fun.s3.us-west-2.amazonaws.com/what-will-cz-say-2025-eoy-ama-trillion",
+      "title": "Trillion",
+      "question": "Will CZ say Trillion during the 2025 EOY AMA?",
+      "description": "Changpeng Zhao (aka CZ) is set to host an AMA this Thursday, Dec 18, 4:30pm UTC+4 https://x.com/cz_binance/status/2001109316695416870\n\nThis market will resolve to \"Yes\" if CZ says the listed term during his appearance at the specified event. Otherwise, the market will resolve to \"No\".\n\nPluralization/possessive of the listed term will count toward the resolution of this market.\n\nInstances where the term is used in a compound word will count regardless of context (e.g. joyful is not a compound word for \"joy,\" however \"killjoy\" is a compounding of the words \"kill\" and \"joy\").\n\nIf this market requires a specified number of mentions of a person’s first or last name, a full-name mention will count as one mention (e.g., if a market is about “Prediction / Market 5+ times,” a mention of “Prediction market” will count once).\n\nAI-generated audio or video will not count toward this market's resolution.\n\nThis market is explicitly about CZ's scheduled address on December 18, 2025. Speeches, events, or comments that occur outside of the named, scheduled event will not qualify toward this market's resolution.\n\nIf this event is definitively cancelled, or otherwise is not aired by December 23, 2025, 11:59 PM UTC+4, this market will resolve to \"No\".\n\nThe resolution source will be the X spaces hosted by BNBCHAIN. Only remarks which are broadcast or streamed live will count toward this market's resolution.",
+      "status": "RESOLVED",
+      "isNegRisk": false,
+      "isYieldBearing": false,
+      "oracleQuestionId": "0x3f19ebbec76e5b50750bac4ca5945cb0d2986c440ae24c070513737a444f2a62",
+      "conditionId": "0x11e4578fdde0e15a3e373233ea87fa59f3e0f9ca99066c9157d4cfdb51ac92a3",
+      "resolverAddress": "0x242E1Ba24f6fC524bfb410062Ca5689A9622613d",
+      "questionIndex": null,
+      "spreadThreshold": 0.06,
+      "shareThreshold": 50,
+      "isBoosted": false,
+      "boostStartsAt": null,
+      "boostEndsAt": null,
+      "polymarketConditionIds": [],
+      "kalshiMarketTicker": null,
+      "categorySlug": "what-will-cz-say-2025-eoy-ama",
+      "createdAt": "2025-12-17T15:41:09.232Z",
+      "decimalPrecision": 2,
+      "marketVariant": "DEFAULT",
+      "variantData": null,
+      "id": 528,
+      "feeRateBps": 200,
+      "resolution": {
+        "name": "No",
+        "indexSet": 2,
+        "status": "WON",
+        "onChainId": "64646943046191733641777129445030744477528389736966132217328636839976050772543"
+      },
+      "outcomes": [
+        {
+          "name": "Yes",
+          "indexSet": 1,
+          "status": "LOST",
+          "onChainId": "43909596152648852984294652572712072006442258590588672074286680436512972349530"
+        },
+        {
+          "name": "No",
+          "indexSet": 2,
+          "status": "WON",
+          "onChainId": "64646943046191733641777129445030744477528389736966132217328636839976050772543"
+        }
+      ]
+    },
+    {
+      "imageUrl": "https://bnb-predict-fun.s3.us-west-2.amazonaws.com/what-will-cz-say-2025-eoy-ama-stablecoin-3-times",
+      "title": "Stablecoin 3+ times",
+      "question": "Will CZ say Stablecoin 3+ times during the 2025 EOY AMA?",
+      "description": "Changpeng Zhao (aka CZ) is set to host an AMA this Thursday, Dec 18, 4:30pm UTC+4 https://x.com/cz_binance/status/2001109316695416870\n\nThis market will resolve to \"Yes\" if CZ says the listed term during his appearance at the specified event. Otherwise, the market will resolve to \"No\".\n\nPluralization/possessive of the listed term will count toward the resolution of this market.\n\nInstances where the term is used in a compound word will count regardless of context (e.g. joyful is not a compound word for \"joy,\" however \"killjoy\" is a compounding of the words \"kill\" and \"joy\").\n\nIf this market requires a specified number of mentions of a person’s first or last name, a full-name mention will count as one mention (e.g., if a market is about “Prediction / Market 5+ times,” a mention of “Prediction market” will count once).\n\nAI-generated audio or video will not count toward this market's resolution.\n\nThis market is explicitly about CZ's scheduled address on December 18, 2025. Speeches, events, or comments that occur outside of the named, scheduled event will not qualify toward this market's resolution.\n\nIf this event is definitively cancelled, or otherwise is not aired by December 23, 2025, 11:59 PM UTC+4, this market will resolve to \"No\".\n\nThe resolution source will be the X spaces hosted by BNBCHAIN. Only remarks which are broadcast or streamed live will count toward this market's resolution.",
+      "status": "RESOLVED",
+      "isNegRisk": false,
+      "isYieldBearing": false,
+      "oracleQuestionId": "0x9786d74c39033dff0ed32fc17f0b33e3a4b53aa0fc8c1c142d14822c219cecc1",
+      "conditionId": "0x1226926d97b38b793fc29db05de605b62fe1de8edd940f53490f3082988141af",
+      "resolverAddress": "0x242E1Ba24f6fC524bfb410062Ca5689A9622613d",
+      "questionIndex": null,
+      "spreadThreshold": 0.06,
+      "shareThreshold": 50,
+      "isBoosted": false,
+      "boostStartsAt": null,
+      "boostEndsAt": null,
+      "polymarketConditionIds": [],
+      "kalshiMarketTicker": null,
+      "categorySlug": "what-will-cz-say-2025-eoy-ama",
+      "createdAt": "2025-12-17T15:42:06.985Z",
+      "decimalPrecision": 2,
+      "marketVariant": "DEFAULT",
+      "variantData": null,
+      "id": 529,
+      "feeRateBps": 200,
+      "resolution": {
+        "name": "Yes",
+        "indexSet": 1,
+        "status": "WON",
+        "onChainId": "91241383732172292225159437227511071473209575751253175271508835497475363181456"
+      },
+      "outcomes": [
+        {
+          "name": "Yes",
+          "indexSet": 1,
+          "status": "WON",
+          "onChainId": "91241383732172292225159437227511071473209575751253175271508835497475363181456"
+        },
+        {
+          "name": "No",
+          "indexSet": 2,
+          "status": "LOST",
+          "onChainId": "3076605433414390346126613905252052012611606708314805619703586856127383967086"
+        }
+      ]
+    }
+  ]
+}

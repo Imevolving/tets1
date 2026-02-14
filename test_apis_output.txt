@@ -1,0 +1,15 @@
+
+Testing Limitless...
+Limitless Response Keys: ["data","totalMarketsCount"]
+Limitless Data Sample: {"data":[{"id":43579,"logo":null,"slug":"dollarbtc-above-dollar7689597-on-feb-4-1200-utc-1770202946655","tags":["Lumy","Recurring","Hourly","Pricechart"],"title":"💎 $BTC above $76895.97 on Feb 4, 12:
+Limitless: Success. Found undefined markets.
+
+Testing Limitless...
+Limitless Response Keys: ["data","totalMarketsCount"]
+Limitless Data Sample: {"data":[{"id":46795,"logo":"https://cdn.limitless.exchange/price-oracles/62/39da33be-6d34-4d5b-8af3-c609c9502aa1.svg","slug":"dollarxrp-above-dollar13812-on-feb-11-1000-utc-1770800665809","tags":["Lu
+Limitless: Success. Found undefined markets.
+
+Testing Limitless...
+Limitless Response Keys: ["data","totalMarketsCount"]
+Limitless Data Sample: {"data":[{"id":47234,"logo":"https://cdn.limitless.exchange/price-oracles/60/2fd1b992-ea43-4b87-9002-0aa637218112.svg","slug":"dollardoge-above-dollar009383-on-feb-12-0900-utc-1770883452767","tags":["
+Limitless: Success. Found undefined markets.

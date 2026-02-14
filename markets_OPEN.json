@@ -1,0 +1,47 @@
+{
+  "imageUrl": "https://static.predict.fun/automarket-btc-usd-15-minutes-gold",
+  "title": "BTC/USD Up or Down - February 11, 4:45-5:00AM ET",
+  "question": "BTC/USD Up or Down - February 11, 4:45-5:00AM ET",
+  "description": "This market will resolve to \"Up\" if the Pyth BTC/USD price at February 11th, 2026 at 04:59:59 AM ET is higher than the starting price of $66,818.83753617.\n\nThis market will resolve to \"Down\" if the Pyth BTC/USD price at February 11th, 2026 at 04:59:59 AM ET is lower than the starting price of $66,818.83753617.\n\nIf the two prices are exactly equal, this market will resolve 50-50.\n\nThe resolution source for this market is the Pyth Network BTC/USD price feed (0xe62df6c8b4a85fe1a67db44dc12de5db330f7ac66b72dc658afedf0f4a415b43). If Pyth data is unavailable, admin may use Binance, Coinbase or any other exchange as fallback.\n\nCreated At: February 11th, 2026 at 04:45:00 AM ET",
+  "status": "REGISTERED",
+  "isNegRisk": false,
+  "isYieldBearing": true,
+  "resolution": null,
+  "oracleQuestionId": "0x22abf4559621ec8fa58f6a9d0c7b7b79dfd8d3d350e6c086dfe13fa1a453cb73",
+  "conditionId": "0xa2ebad301ec28f67c3e746cfd719fed22a839a11f1f63ccd5eecc4befe5f9d3b",
+  "resolverAddress": "0x947cc06D38d3cB0a2BB5AdFB668b99B4FF53d7B4",
+  "questionIndex": null,
+  "spreadThreshold": 0.06,
+  "shareThreshold": 50,
+  "isBoosted": true,
+  "boostStartsAt": "2026-02-11T09:45:00.000Z",
+  "boostEndsAt": "2026-02-11T09:59:59.000Z",
+  "polymarketConditionIds": [],
+  "kalshiMarketTicker": null,
+  "categorySlug": "btc-usd-up-down-2026-02-11-04-45-15-minutes",
+  "createdAt": "2026-02-11T09:45:11.877Z",
+  "decimalPrecision": 2,
+  "marketVariant": "CRYPTO_UP_DOWN",
+  "variantData": {
+    "type": "CRYPTO_UP_DOWN",
+    "startPrice": 66818.83753617,
+    "endPrice": null,
+    "priceFeedId": "0xe62df6c8b4a85fe1a67db44dc12de5db330f7ac66b72dc658afedf0f4a415b43"
+  },
+  "id": 8014,
+  "feeRateBps": 200,
+  "outcomes": [
+    {
+      "name": "Up",
+      "indexSet": 1,
+      "status": null,
+      "onChainId": "18899986951730092052601522840791653202189042658623043191581714826368663687420"
+    },
+    {
+      "name": "Down",
+      "indexSet": 2,
+      "status": null,
+      "onChainId": "59019248411910906229742253611827339462765921213892567337941308181683111225681"
+    }
+  ]
+}

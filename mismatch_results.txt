@@ -1,0 +1,14 @@
+
+Case 1:
+Q1: Will Candidate O win the 2026 Portugal presidential election?
+Q2: Will António José Seguro win the 2026 Portugal presidential election?
+Dice Similarity: 0.8037
+Entities Match: true
+RESULT: Correctly mismatched.
+
+Case 2:
+Q1: Will Polymarket launch a token by December 31st, 2026?
+Q2: Will prjx launch a token by December 31, 2026?
+Dice Similarity: 0.8261
+Entities Match: false
+RESULT: Correctly mismatched.

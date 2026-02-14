@@ -1,0 +1,15 @@
+Limitless Total: 25
+--- LIMITLESS SAMPLE (First 5) ---
+[L] 💎 $DOGE above $0.10385 on Feb 4, 23:00 UTC?
+[L] 💎 $XRP above $1.5289 on Feb 4, 23:00 UTC?
+[L] 💎 $BTC above $73389.30 on Feb 4, 23:00 UTC?
+[L] 💎 $ETH above $2148.59 on Feb 4, 23:00 UTC?
+[L] 💎 $SOL above $92.086 on Feb 4, 23:00 UTC?
+
+Kalshi Total: 0
+--- KALSHI SAMPLE (First 5) ---
+
+--- MATCH CANDIDATES ---
+[L-Match] 💎 $BTC above $73389.30 on Feb 4, 23:00 UTC? (End: Feb 4, 2026)
+[L-Match] 💎 $BTC above $71936.05 on Feb 4, 23:00 UTC? (End: Feb 4, 2026)
+[L-Match] 💎 $BTC above $72636.08 on Feb 4, 23:00 UTC? (End: Feb 4, 2026)
